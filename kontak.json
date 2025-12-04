@@ -1,0 +1,33 @@
+{
+  "kontak": [
+    {
+      "nama": "fahrul",
+      "nomor": "081916619129",
+      "kategori": "Teman",
+      "tanggal_lahir": "",
+      "ultah": "11-05"
+    },
+    {
+      "nama": "rina",
+      "nomor": "052641132334",
+      "kategori": "Teman",
+      "tanggal_lahir": "09-01-2008",
+      "ultah": "11-09"
+    },
+    {
+      "nama": "Andi",
+      "nomor": "085136469854"
+    }
+  ],
+  "reminder": [
+    {
+      "kontak": "rapat",
+      "tanggal": "05-12-2025",
+      "desc": "kelas"
+    },
+    {
+      "desc": "rapat",
+      "tanggal": "5-12"
+    }
+  ]
+}
